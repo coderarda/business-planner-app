@@ -1,5 +1,5 @@
 import "./Calendar.css";
-import { CalendarUI } from "../components/CalendarUI";
+import { CalendarUI } from "../components/CalendarUI.js";
 import { Table, Tbody } from "@chakra-ui/react";
 
 

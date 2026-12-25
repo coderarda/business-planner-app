@@ -1,2 +1,5 @@
 allowBuilds:
   esbuild: true
+minimumReleaseAgeExclude:
+  - '@fontsource-variable/mulish@6.0.0'
+  - '@fontsource-variable/work-sans@6.0.0'
